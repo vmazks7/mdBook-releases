@@ -6,9 +6,8 @@
 
 ## Установка в Windows
 
-1. Откройте [релизы mdBook](https://github.com/vmazks7/mdBook-releases/releases).
-2. В разделе **Assets** выберите установщик для Windows x64 с именем `mdBook_<версия>_x64-setup.exe`. Если релизов пока нет, приложение можно собрать из исходников.
-3. Запустите установщик. В него включён установщик WebView2 для работы без сети.
+1. [Скачайте mdBook 0.1.0 для Windows x64](https://github.com/vmazks7/mdBook-releases/releases/download/v0.1.0/mdBook_0.1.0_x64-setup.exe).
+2. Запустите `mdBook_0.1.0_x64-setup.exe` и следуйте инструкциям. Установщик WebView2 входит в комплект, поэтому подключение к интернету не требуется.
 
 ## Первые шаги
 
